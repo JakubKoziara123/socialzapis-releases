@@ -1,14 +1,14 @@
 # Radar Blisko
 
-[**Pobierz Radar Blisko 1.4.1 na Androida**](1.4.1/Radar-Blisko-1.4.1.apk?raw=true)
+[**Pobierz Radar Blisko 1.4.2 na Androida**](1.4.2/Radar-Blisko-1.4.2.apk?raw=true)
 
-Radar Blisko 1.4.1 przygotowuje raport przed otwarciem okna zapisu i umożliwia wysłanie go jako pliku tekstowego. Instalacja obok wersji 1.4 uruchamia nową historię obserwacji.
+Od wersji 1.4.2 Radar sprawdza aktualizacje przy otwieraniu aplikacji. Gdy pojawi się nowsza wersja, wybierz przycisk aktualizacji i potwierdź instalację w Androidzie. Przejście z 1.4.1 na 1.4.2 wymaga pobrania APK z powyższego linku.
 
-SHA-256 APK `4c0544a3960f6e6ab5cfbb81f8f4001d342603780e95e66089105fbc7f5d7d3f`
+SHA-256 APK `36d7e4a0008104bdb2ee1b156c94dbb999642e576a7803414f8953273b2b49e9`
 
 ## Publikacja następnych wersji
 
-Publikuj każdą aktualizację Radaru w katalogu `radar/<wersja>/` na gałęzi `main`, aktualizując odsyłacz i sumę kontrolną na tej stronie. Wydania GitHub w tym repozytorium obsługują aktualizacje Socjopaty.
+Publikuj każdą aktualizację Radaru w katalogu `radar/<wersja>/` na gałęzi `main`, aktualizując odsyłacz i sumę kontrolną na tej stronie. W tym samym commicie zaktualizuj `radar/update.json` z polami `version`, `versionCode`, `sizeBytes` i `sha256` podpisanego APK. Wydania GitHub w tym repozytorium obsługują aktualizacje Socjopaty.
 
 Zachowuj identyfikator aplikacji `pl.blisko.radar.field.export` i zwiększaj `versionCode`. Przed publikacją zweryfikuj podpis poleceniem `apksigner verify --print-certs` oraz porównaj odcisk certyfikatu SHA-256 z wartością poniżej.
 
