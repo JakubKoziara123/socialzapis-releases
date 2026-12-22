@@ -1,12 +1,14 @@
 # Radar Blisko
 
-[**Pobierz Radar Blisko 1.4.3 na Androida**](1.4.3/Radar-Blisko-1.4.3.apk?raw=true)
+[**Pobierz Radar Blisko 1.4.4 na Androida**](1.4.4/Radar-Blisko-1.4.4.apk?raw=true)
 
 Od wersji 1.4.2 Radar sprawdza aktualizacje przy otwieraniu aplikacji. Gdy pojawi się nowsza wersja, wybierz przycisk aktualizacji i potwierdź instalację w Androidzie. Przejście z 1.4.1 na 1.4.2 wymaga pobrania APK z powyższego linku.
 
-SHA-256 APK `44d15eac436bdaf20378f668c6091e27b12ebe4bad56b4a024bbcb73a47e023a`
+SHA-256 APK `1215b40e542d13be67dbc140ad3aac45417aab147972ddd552146cdc69ac428e`
 
 Wersja 1.4.3 dodaje trzysekundową animację alarmu oraz przycisk „Pokaż próbny alarm”.
+
+Wersja 1.4.4 uruchamia czuwanie po przyznaniu wyjątku od optymalizacji baterii. Pauza trwa 24 godziny i można ją zakończyć wcześniej przyciskiem „Wznów teraz”.
 
 ## Publikacja następnych wersji
 
