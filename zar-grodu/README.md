@@ -1,6 +1,6 @@
 # Żar Grodu
 
-**[Pobierz Żar Grodu 0.1 na Androida](https://raw.githubusercontent.com/JakubKoziara123/socialzapis-releases/main/zar-grodu/0.1/Zar-Grodu-0.1.apk)**
+**[Pobierz Żar Grodu 0.2 na Androida](https://raw.githubusercontent.com/JakubKoziara123/socialzapis-releases/main/zar-grodu/0.2/Zar-Grodu-0.2.apk)**
 
 Autorska strategia 3D po polsku. Zbuduj osadę, sprzedawaj chleb i broń przepraw. Gra działa offline. Wymaga Androida 8 lub nowszego, obsługi OpenGL ES 3 i WebGL w Android System WebView.
 
@@ -13,12 +13,19 @@ Autorska strategia 3D po polsku. Zbuduj osadę, sprzedawaj chleb i broń przepra
 - Wojowie bronią osady automatycznie. Wybierz **Drużyna**, aby wydać wspólny rozkaz. Wygrasz po osiągnięciu celów gospodarczych lub zdobyciu wrogiego grodu.
 - Przesuwaj mapę jednym palcem i przybliżaj dwoma. Gra zapisuje bieżącą wyprawę na urządzeniu.
 
-## Wydanie testowe 0.1
+## Nowości w wersji 0.2
 
-Trzy wyprawy w tej samej dolinie. Testowane na emulatorze Androida. Dialogi są tekstowe.
+- Mapa o powierzchni 10 razy większej, dziewięć mostów i dwanaście skrzyń ze znaleziskami.
+- Przytrzymaj palec i przeciągnij ramkę albo wybierz **Grupa**, dotknij wybranych postaci i potwierdź przez **Gotowe**. Następnie dotknij miejsca docelowego.
+- Po zaznaczeniu zobaczysz nazwę i zdrowie postaci albo skład grupy.
+- Nowa muzyka w tle oraz 23 polskie nagrania głosowe. Wybrane żarty nadal są tylko tekstowe. W pauzie możesz osobno wyłączyć muzykę, głosy lub dymki.
 
-Pakiet `pl.zargrodu.rts` · versionCode 1
+Zainstaluj APK na wersji 0.1, aby zachować postęp. Nowa wyprawa przenosi gród przeciwnika dalej na wschód. Stary zapis zachowuje wcześniejszy układ osady.
 
-SHA-256 APK `0dadc6618ea8c776c119a1ca6505e5b26f5be6cc8f279c0de363dc2c8909933f`
+Pakiet `pl.zargrodu.rts` · versionCode 2
+
+SHA-256 APK `65ad7f42796a463296b7aa7a0b343c391db82a3660ad4121e8e04fe6b5bfd165`
 
 SHA-256 certyfikatu `58dfed4840b02e5d24addc71276752ceadee38e60a30d0be37186ea3123730f9`
+
+[Poprzednia wersja 0.1](https://raw.githubusercontent.com/JakubKoziara123/socialzapis-releases/main/zar-grodu/0.1/Zar-Grodu-0.1.apk)
